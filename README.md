@@ -45,7 +45,8 @@ There are 3 wallpapers in `backgrounds/`. Cycle through them with `omarchy theme
 | `colors.toml` | The palette. Omarchy builds every app's config from this file. |
 | `hyprland.lua` | Window borders. Active windows get a blue to off-white gradient, inactive ones a dark gray. |
 | `icons.theme` | Uses the `Yaru-blue-dark` icon set. |
-| `t3code.json` | Hand-tuned T3 Code theme with a brighter `#346bf1` accent and quiet borders. Its CSS puts the sidebar and top bar on one gray `#0d0d0d` shell and sets the chat in a darker `#080808` card with 10px corners. Scrollbars stay hidden until the pointer is over a scrollable area. The CSS needs T3 Code 0.1.10 or newer, and older versions use the colors only. Replaces the one Omarchy generates. |
+| `t3code.json` | Hand-tuned T3 Code theme with a brighter `#346bf1` accent and quiet borders. Its CSS sets the whole main panel, title bar included, as one `#0a0a0a` card with 10px corners on the sidebar's `#0f0f0f` background. Messages keep T3 Code's own style, apart from 10px corners on yours. Scrollbars stay hidden until the pointer is over a scrollable area. The chat's scrollbar shows only while scrolling or with the pointer on the bar. The CSS needs T3 Code 0.1.10 or newer, and older versions use the colors only. Replaces the one Omarchy generates. |
+| `t3code.css` | Empty on purpose. It stops Omarchy from adding its own square corners and gray borders to T3 Code. |
 | `backgrounds/` | The wallpapers. |
 | `desktop.png`, `preview.png`, `preview-unlock.png` | The screenshots above. |
 
